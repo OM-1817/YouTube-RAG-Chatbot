@@ -10,7 +10,12 @@ embeddings = OllamaEmbeddings(model="bge-m3")
 
 def create_retriever(video_id):
 
-    index_path = f"faiss_index_{video_id}"
+    os.makedirs("vectors", exist_ok=True)
+
+    index_path = os.path.join(
+        "vectors",
+        f"faiss_index_{video_id}"
+    )
     if os.path.exists(index_path):
 
         print("Loading existing FAISS index...")
