@@ -1,7 +1,6 @@
 youtube-transcript-api
 langchain-community
 faiss-cpu
-tiktoken
 langchain-ollama
 langchain-chroma
 langchain-text-splitters
